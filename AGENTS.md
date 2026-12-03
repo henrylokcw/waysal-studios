@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,11 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Website structure
+
+- Keep shared navigation and footer in the root layout; content pages use separate TanStack routes so browsing has stable URLs.
+- Keep creation catalog data in a browser-safe module and display unreleased sample projects as concepts, never fabricate download files or video destinations.
+- Use the hosted original reference font and semantic styling tokens in the global stylesheet to keep the reference design consistent.
